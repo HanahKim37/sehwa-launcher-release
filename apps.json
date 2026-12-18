@@ -1,0 +1,51 @@
+{
+  "apps": [
+    {
+      "id": "grad-analysis",
+      "name": "졸업생 입시 분석",
+      "desc": "승인된 선생님만 · 구글 로그인",
+      "icon": "🎓",
+      "type": "web",
+      "url": "https://sh-grad-analysis-2026.web.app/",
+      "group": "담임",
+      "term": "상시"
+    },
+    {
+      "id": "timetable",
+      "name": "개인 시간표",
+      "desc": "반·학생 시간표 보기 · PDF · 인쇄",
+      "icon": "🗓️",
+      "type": "builtin",
+      "group": "담임",
+      "term": "학기초"
+    },
+    {
+      "id": "library",
+      "name": "도서관 프로그램",
+      "desc": "독서가 선정 · 추첨",
+      "icon": "📚",
+      "type": "web",
+      "url": "https://sehwa-library.streamlit.app/",
+      "group": "담임",
+      "term": "학기말"
+    },
+    {
+      "id": "subject-design",
+      "name": "선택과목 설계",
+      "desc": "선택과목 설계 · 권장과목 점검",
+      "icon": "🧭",
+      "type": "web",
+      "url": "https://sehwa-subject-design.streamlit.app/",
+      "group": "담임",
+      "term": "학기말"
+    },
+    {
+      "id": "grade-report",
+      "name": "성적 분석",
+      "desc": "일람표 엑셀 → 분석 보고서",
+      "icon": "📊",
+      "type": "builtin",
+      "group": "교과"
+    }
+  ]
+}
