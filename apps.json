@@ -1,12 +1,106 @@
 {
   "apps": [
     {
+      "id": "schedule",
+      "name": "학사일정",
+      "desc": "나이스 학사일정 달력",
+      "icon": "📅",
+      "type": "builtin",
+      "group": "학교",
+      "term": "일정"
+    },
+    {
+      "id": "weekly-plan",
+      "name": "주간교육활동",
+      "desc": "",
+      "icon": "🗒️",
+      "type": "web",
+      "url": "",
+      "group": "학교",
+      "term": "일정"
+    },
+    {
+      "id": "dinner-signup",
+      "name": "석식",
+      "desc": "",
+      "icon": "🍱",
+      "type": "web",
+      "group": "학교",
+      "private": true,
+      "term": "신청"
+    },
+    {
+      "id": "room-booking",
+      "name": "꿈나눔카페/민원상담실 사용",
+      "desc": "",
+      "icon": "☕",
+      "type": "web",
+      "group": "학교",
+      "private": true,
+      "term": "신청"
+    },
+    {
+      "id": "repair-request",
+      "name": "수리 요청서",
+      "desc": "",
+      "icon": "🔧",
+      "type": "web",
+      "group": "학교",
+      "private": true,
+      "term": "신청"
+    },
+    {
+      "id": "roster",
+      "name": "명렬표",
+      "desc": "",
+      "icon": "👥",
+      "type": "web",
+      "group": "학교",
+      "private": true,
+      "term": "자료"
+    },
+    {
+      "id": "rules-attendance",
+      "name": "출결상황",
+      "desc": "결석, 지각, 조퇴",
+      "icon": "📋",
+      "type": "builtin",
+      "group": "학교",
+      "term": "규정"
+    },
+    {
+      "id": "alarms",
+      "name": "알림 설정",
+      "desc": "내 알림 만들기 · 급식 알림 켜고 끄기",
+      "icon": "🔔",
+      "type": "builtin",
+      "group": "알림"
+    },
+    {
+      "id": "meal",
+      "name": "오늘 급식",
+      "desc": "캐릭터가 오늘 급식을 알려 줘요",
+      "icon": "🍚",
+      "type": "builtin",
+      "group": "알림"
+    },
+    {
       "id": "grad-analysis",
       "name": "졸업생 입시 분석",
-      "desc": "승인된 선생님만 · 구글 로그인",
+      "desc": "성적 및 입시 상담 시 활용",
       "icon": "🎓",
       "type": "web",
       "url": "https://sh-grad-analysis-2026.web.app/",
+      "group": "담임",
+      "term": "상시"
+    },
+    {
+      "id": "board-notice",
+      "name": "전자칠판 알림장",
+      "desc": "교실 전자칠판에 알림 띄우기",
+      "icon": "📺",
+      "type": "web",
+      "url": "https://campusnotice-teacher-web.vercel.app/",
       "group": "담임",
       "term": "상시"
     },
@@ -20,22 +114,20 @@
       "term": "학기초"
     },
     {
-      "id": "library",
-      "name": "도서관 프로그램",
-      "desc": "독서가 선정 · 추첨",
+      "id": "reading",
+      "name": "독서가",
+      "desc": "독서가 충족 여부 판별",
       "icon": "📚",
-      "type": "web",
-      "url": "https://sehwa-library.streamlit.app/",
+      "type": "builtin",
       "group": "담임",
       "term": "학기말"
     },
     {
       "id": "subject-design",
       "name": "선택과목 설계",
-      "desc": "선택과목 설계 · 권장과목 점검",
+      "desc": "권장과목 점검, 선택과목 설계",
       "icon": "🧭",
-      "type": "web",
-      "url": "https://sehwa-subject-design.streamlit.app/",
+      "type": "builtin",
       "group": "담임",
       "term": "학기말"
     },
@@ -46,6 +138,14 @@
       "icon": "📊",
       "type": "builtin",
       "group": "교과"
+    },
+    {
+      "id": "dept-board",
+      "name": "부서별 게시판",
+      "desc": "",
+      "icon": "📋",
+      "type": "builtin",
+      "group": "행정"
     }
   ]
 }
