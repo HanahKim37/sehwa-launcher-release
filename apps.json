@@ -59,6 +59,16 @@
       "term": "신청"
     },
     {
+      "id": "training-signature",
+      "name": "교직원 연수 전자서명",
+      "desc": "",
+      "icon": "✍️",
+      "type": "web",
+      "group": "학교",
+      "private": true,
+      "term": "신청"
+    },
+    {
       "id": "roster",
       "name": "명렬표",
       "desc": "",
@@ -141,18 +151,18 @@
       "term": "학기말"
     },
     {
-      "id": "grade-report",
-      "name": "성적 분석",
-      "desc": "일람표 엑셀 → 분석 보고서",
-      "icon": "📊",
-      "type": "builtin",
-      "group": "교과"
-    },
-    {
       "id": "progress",
       "name": "진도계획표",
       "desc": "반별 차시 자동 계산 · 결손·보강",
       "icon": "📘",
+      "type": "builtin",
+      "group": "교과"
+    },
+    {
+      "id": "grade-report",
+      "name": "성적 분석",
+      "desc": "일람표 엑셀 → 분석 보고서",
+      "icon": "📊",
       "type": "builtin",
       "group": "교과"
     },
