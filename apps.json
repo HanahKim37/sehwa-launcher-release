@@ -49,6 +49,16 @@
       "term": "신청"
     },
     {
+      "id": "hall-booking",
+      "name": "대회의실, 강당",
+      "desc": "",
+      "icon": "🏛️",
+      "type": "web",
+      "group": "학교",
+      "private": true,
+      "term": "신청"
+    },
+    {
       "id": "repair-request",
       "name": "수리 요청서",
       "desc": "",
