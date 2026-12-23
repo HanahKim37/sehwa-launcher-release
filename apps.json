@@ -167,6 +167,14 @@
       "group": "교과"
     },
     {
+      "id": "seteuk-upload",
+      "name": "세특 일괄 올리기용 엑셀 파일 만들기",
+      "desc": "내 세특 엑셀 → 나이스 업로드용 엑셀",
+      "icon": "📝",
+      "type": "builtin",
+      "group": "교과"
+    },
+    {
       "id": "dept-board",
       "name": "부서별 게시판",
       "desc": "",
